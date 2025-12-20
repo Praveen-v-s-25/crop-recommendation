@@ -1,0 +1,11 @@
+streamlit
+numpy
+pandas
+joblib
+torch
+torchvision
+timm
+pillow
+openpyxl
+requests
+scikit-learn
